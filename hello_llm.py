@@ -15,14 +15,15 @@ if not my_api_key:
     raise ValueError("GROQ_API_KEY environment variable is not set.")
 
 client = Groq(api_key=my_api_key)
-model = "llama-3.3-70b-versatile"
+model = "openai/gpt-oss-120b"
 role = "user"
-prompt = "Do you Know Pratyush Narian?"
+content = "Do you Know Pratyush Narian?"
 message = {
     "role" : role,
-    "prompt" : prompt,
+    "content": content,
 }
 
 messages = [message]
 
 response = client.chat.completions.create(model=model,messages = messages)
+print(response)
