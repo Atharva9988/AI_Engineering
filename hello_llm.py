@@ -27,3 +27,10 @@ messages = [message]
 
 response = client.chat.completions.create(model=model,messages = messages)
 print(response)
+
+print("--------------------------------------------------------------------------------------------")
+print("XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX")
+print("--------------------------------------------------------------------------------------------")
+
+answer = response.choices[0].message.content
+print(answer)
