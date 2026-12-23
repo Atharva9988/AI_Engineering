@@ -1,12 +1,10 @@
-# Python-generated files
+.venv/
+venv/
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+*.py[cod]
 .env
+.env.*
+!.env.example
+
+.git_backup/
 week1/day1/.git_backup/
