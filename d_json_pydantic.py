@@ -1,12 +1,11 @@
 
 import os
+from contextlib import suppress
 from importlib import import_module
 
-try:
+with suppress(ModuleNotFoundError):
     load_dotenv = import_module("dotenv").load_dotenv
     load_dotenv()
-except ModuleNotFoundError:
-    pass
 
 Groq = import_module("groq").Groq
 
