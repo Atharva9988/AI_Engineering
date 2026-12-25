@@ -345,4 +345,5 @@ for candidate in worst_2:
         candidate["score"],
         "%"
     )
+
     print(candidate["details"])
