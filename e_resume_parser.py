@@ -304,10 +304,6 @@ for file_path in resume_folder.iterdir():
     parsed_resume=parse_resume(resume_text) # llm call1
     time.sleep(5)
     result = final_score(job, parsed_resume) #llm caLL2
-    #score and details
-    #acount chtgpt
-    # request bhejna shhur krega millions
-    #chattgot server jam ho jayega
     time.sleep(5)
     print("Score:", result.score)
     all_results.append({
