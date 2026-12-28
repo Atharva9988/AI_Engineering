@@ -10,5 +10,24 @@ if not my_api_key:
     raise ValueError("API KEY not found!")
 
 client = Groq(api_key=my_api_key)
-model="llama-3.3-70b-versatile"
+model="openai/gpt-oss-120b"
 
+def llm_ans(prompt):
+    message={
+        "role" : "user",
+        "content" : prompt
+    }
+    messages=[message]
+    response=client.chat.completions.create(model=model, messages=messages)
+    return response.choices[0].message.content
+
+
+bad_prompt="""
+#ROLE:
+You are a support assistant at a laptop company.
+This is a customer complain:
+My laptop is not working!
+Classify this.
+"""
+
+print(llm_ans(bad_prompt))
