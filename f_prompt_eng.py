@@ -30,7 +30,7 @@ You have to classify the issue in a category.
 #CONSTRAINT:
 You have to categorise the issue in one of 3 categories- billing, software, hardware.
 This is a customer complain:
-My laptop is not working!
+My friend angry with me!
 Classify this.
 """
 
