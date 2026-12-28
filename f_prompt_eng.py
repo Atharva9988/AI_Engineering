@@ -25,6 +25,8 @@ def llm_ans(prompt):
 bad_prompt="""
 #ROLE:
 You are a support assistant at a laptop company.
+#Task:
+You have to classify the issue in a category.
 This is a customer complain:
 My laptop is not working!
 Classify this.
