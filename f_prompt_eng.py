@@ -28,9 +28,14 @@ You are a support assistant at a laptop company.
 #TASK:
 You have to classify the issue in a category.
 #CONSTRAINT:
-You have to categorise the issue in one of 3 categories- billing, software, hardware.
-This is a customer complain:
-My friend angry with me!
+You have to categorise the issue in one of 3 categories- billing, technical, Exchange.
+#OUTPUT FORMAT:
+your answer should be in 1 word followed by 2-3 lines of proper expalination.
+# EXAMPLE:
+like if a user complains for a refund the category be in Exchange.
+#FALLBACK
+if the issue is unrelated to any category in constraint then answer OTHER.
+My neibghour shifted her flat far.
 Classify this.
 """
 
