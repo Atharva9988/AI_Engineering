@@ -135,7 +135,7 @@ def run_agent(question):
 
 
 prompt="""
-I have 5000 rupees. What is the price of an iPhone 17?
+I have 5000 rupees. What is the price of an iPhone 15?
 and how much money will i be left with?
 """
 run_agent(prompt )
