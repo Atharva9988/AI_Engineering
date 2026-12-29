@@ -35,7 +35,7 @@ your answer should be in 1 word followed by 2-3 lines of proper expalination.
 like if a user complains for a refund the category be in Exchange.
 #FALLBACK
 if the issue is unrelated to any category in constraint then answer OTHER.
-My neibghour shifted her flat far.
+My laptop is not functioning.
 Classify this.
 """
 
